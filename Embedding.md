@@ -1,12 +1,13 @@
 By default, CViTjs is designed to be used as a standalone page, but it is fairly easy to embed.
 
-## Include in page head:
+## Include in the Page Head:
 ```
 <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 <script src="build/cvit.min.js"></script>
 ```
 
-#Include in page body
+## Include in the Page Body
+
 ```
 <div class="container" id="cvit-app" />
 ```
