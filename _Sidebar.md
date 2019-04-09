@@ -11,6 +11,7 @@
 * [[Cvit.Conf]]
 * [[Data.Conf]]
     * [[ \[general]|general]]
+    * [[ \[classes]|classes]]
     * [[ \[centromere]|centromere]]
     * [[ \[position]|position]]
     * [[ \[range]|range]]
