@@ -1,7 +1,7 @@
 **CViTjs**
 * [[Home]]
 
-**Getting Started**
+**[[Getting Started|Get-Started]]**
 * [[Install]]
 * [[Use with Tripal BLAST|Install-Tripal]]
 
