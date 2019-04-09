@@ -1,5 +1,4 @@
 # CViTjs - Chromosome Visualization Tool, the JavaScript edition
-![CViTjs](img/cvitjs.png?raw=true)
 
 CViTjs is an interactive JavaScript implementation of the original Chromosome 
 Visualization Tool (<a href="https://sourceforge.net/projects/cvit/">CViT</a>), 
