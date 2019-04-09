@@ -6,7 +6,7 @@ What you need to know about getting started with CViTjs
 + [Controlling The Display](#controlling-the-display)
 
 ## Install
-Before doing anything, [[install|Install]] CViTjs. This process installs the remaining dependencies required by the tool, and builds a minimized script to deliver to the browser. CViTjs has been tested to work with IE9+, Safari, Firefox and Chrome, and should work without issues in any browser older than IE10.
+Before doing anything, [[install CViTjs|Install]]. This process installs the remaining dependencies required by the tool, and builds a minimized script to deliver to the browser. CViTjs has been tested to work with IE9+, Safari, Firefox and Chrome, and should work without issues in any browser older than IE10.
 
 ## Setup
 
