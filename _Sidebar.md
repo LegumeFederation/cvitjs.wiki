@@ -3,6 +3,7 @@
 
 **[[Getting Started|Getting-Started]]**
 * [[Install]]
+* [[Embedding]]
 * [[Use with Tripal BLAST|Install-Tripal]]
 
 **Configuration**
@@ -10,6 +11,7 @@
 * [[Cvit.Conf]]
 * [[Data.Conf]]
     * [[test]]
+
 **Glyphs**
 
 
